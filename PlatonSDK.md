@@ -35,19 +35,38 @@
     android:value="ваш_пароль_клиента"/>
 <meta-data
     android:name="com.platon.sdk.PAYMENT_URL"
-    android:value="ваша_адресса_платежа"/>
+    android:value="ваш_адрес_платежа"/>
+<meta-data
+    android:name="com.platon.sdk.TERM_URL_3DS"
+    android:value="ваш_адрес_обратного_вызова_пользователя_3DS"/>
 ```
 
 Затем вы должны вызвать этот метод для инициализации с помощью вышеупомянутых полей:
 ```java
-public static void init(@NonNull final Context context)
+PlatonSdk.init(your_context);
 ```
 
 Если вышеупомянутые поля не указаны в AndroidManifest.xml проекта или вы попытаетесь вызвать часть адаптера без инициализации, то вызовет **PlatonSdkNotInitializedException**.
 
 Или вы можете запустить этот СДК следующим способом:
+```java
+PlatonSdk.init(
+    getApplicationContext(),
+    getString(R.string.your_client_key_web),
+    getString(R.string.your_client_pass_web),
+    getString(R.string.your_payment_url_web)
+);
+```
 
 Или если ваша учетная запись поддерживает 3DSecure:
-
+```java
+PlatonSdk.init(
+    getApplicationContext(),
+    getString(R.string.your_client_key),
+    getString(R.string.your_client_pass),
+    getString(R.string.your_payment_url),
+    getString(R.string.your_term_url_3ds)
+);
+```
 
 Чтобы протестировать или смоделировать ваши запросы к платежной системе, используйте среду *PlatonCard.Test*.
