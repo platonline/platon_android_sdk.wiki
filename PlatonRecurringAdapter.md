@@ -8,7 +8,7 @@
 * **secure3d** - успешный с URL-запросом на странице 3D проверки
 * **async** - успешный асинхронный
 * **error** - ошибка процесса оплаты
-* **failure** - ошибка процесса оплаты
+* **failure** - ошибка запроса
 ```java
 private Call performRecurring(
     @Nullable final String async,
