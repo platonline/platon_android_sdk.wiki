@@ -17,12 +17,12 @@
 
 Вы должны получить следующую информацию от администратора и
 установите их в AndroidManifest.xml, чтобы начать работу с Платформой Платформы:
-* **[Credentials]().CLIENT_KEY** - ключ клиента
-* **[Credentials]().CLIENT_PASS** - пароль клиента
-* **[Credentials]().PAYMENT_URL** - URL-адрес платежа
+* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).CLIENT_KEY** - ключ клиента
+* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).CLIENT_PASS** - пароль клиента
+* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).PAYMENT_URL** - URL-адрес платежа
 
 Следующее поле требуется, если ваша учетная запись поддерживает 3DSecure:
-* **[Credentials]().TERM_URL_3DS** - URL-адрес обратного вызова пользователя 3DS
+* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).TERM_URL_3DS** - URL-адрес обратного вызова пользователя 3DS
 
 Затем вы должны вызвать этот метод для инициализации с помощью вышеупомянутых полей:
 
