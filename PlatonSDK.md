@@ -15,17 +15,33 @@
 <br/>
 <br/>
 
-Вы должны получить следующую информацию от администратора и
-установите их в AndroidManifest.xml, чтобы начать работу с Платформой Платформы:
-* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).CLIENT_KEY** - ключ клиента
-* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).CLIENT_PASS** - пароль клиента
-* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).PAYMENT_URL** - URL-адрес платежа
+Вы должны получить следующую информацию от администратора и установите их в AndroidManifest.xml, чтобы начать работу с платформой:
+* **com.platon.sdk.CLIENT_KEY** - ключ клиента
+* **com.platon.sdk.CLIENT_PASS** - пароль клиента
+* **com.platon.sdk.PAYMENT_URL** - URL-адрес платежа
 
 Следующее поле требуется, если ваша учетная запись поддерживает 3DSecure:
-* **[Credentials](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).TERM_URL_3DS** - URL-адрес обратного вызова пользователя 3DS
+* **com.platon.sdk.TERM_URL_3DS** - URL-адрес обратного вызова пользователя 3DS
+
+Детальнее о этих полях описано [здесь](https://github.com/platonline/platon_android_sdk/wiki/PlatonCredentials).
+
+Пример использования:
+```java
+<meta-data
+    android:name="com.platon.sdk.CLIENT_KEY"
+    android:value="ваш_ключ_клиента"/>
+<meta-data
+    android:name="com.platon.sdk.CLIENT_PASS"
+    android:value="ваш_пароль_клиента"/>
+<meta-data
+    android:name="com.platon.sdk.PAYMENT_URL"
+    android:value="ваша_адресса_платежа"/>
+```
 
 Затем вы должны вызвать этот метод для инициализации с помощью вышеупомянутых полей:
-
+```java
+public static void init(@NonNull final Context context)
+```
 
 Если вышеупомянутые поля не указаны в AndroidManifest.xml проекта или вы попытаетесь вызвать часть адаптера без инициализации, то вызовет **PlatonSdkNotInitializedException**.
 
