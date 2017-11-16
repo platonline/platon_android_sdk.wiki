@@ -29,16 +29,16 @@
 ```java
 <meta-data
     android:name="com.platon.sdk.CLIENT_KEY"
-    android:value="ваш_ключ_клиента"/>
+    android:value="@string/your_client_key"/>
 <meta-data
     android:name="com.platon.sdk.CLIENT_PASS"
-    android:value="ваш_пароль_клиента"/>
+    android:value="@string/your_client_pass"/>
 <meta-data
     android:name="com.platon.sdk.PAYMENT_URL"
-    android:value="ваш_адрес_платежа"/>
+    android:value="@string/your_payment_url"/>
 <meta-data
     android:name="com.platon.sdk.TERM_URL_3DS"
-    android:value="ваш_адрес_обратного_вызова_пользователя_3DS"/>
+    android:value="@string/your_term_url_3ds"/>
 ```
 
 Затем вы должны вызвать этот метод для инициализации с помощью вышеупомянутых полей:
@@ -52,9 +52,9 @@ PlatonSdk.init(your_context);
 ```java
 PlatonSdk.init(
     getApplicationContext(),
-    getString(R.string.your_client_key_web),
-    getString(R.string.your_client_pass_web),
-    getString(R.string.your_payment_url_web)
+    getString(R.string.your_client_key),
+    getString(R.string.your_client_pass),
+    getString(R.string.your_payment_url)
 );
 ```
 
