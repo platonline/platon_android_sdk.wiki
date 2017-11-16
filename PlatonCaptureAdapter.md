@@ -4,8 +4,9 @@
 
 Результат запроса - разные статусы оплаты в зависимости от отправленных параметров:
 * **success** - успешный
-* **unsuccess** - не успешный
-* **failure** - ошибка процесса оплаты
+* **decline** - отмененный
+* **error** - ошибка процесса оплаты
+* **failure** - ошибка запроса
 ```java
 public Call capture(
     @NonNull final String transactionId,
