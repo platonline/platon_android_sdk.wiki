@@ -43,7 +43,7 @@
 
 Затем вы должны вызвать этот метод для инициализации с помощью вышеупомянутых полей:
 ```java
-PlatonSdk.init(your_context);
+PlatonSdk.init(yourContext);
 ```
 
 Если вышеупомянутые поля не указаны в AndroidManifest.xml проекта или вы попытаетесь вызвать часть адаптера без инициализации, то вызовет **PlatonSdkNotInitializedException**.
