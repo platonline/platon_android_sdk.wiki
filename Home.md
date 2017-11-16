@@ -19,5 +19,3 @@ PlatonRecurring платежи, используемые для создания
 * [PlatonTransactionAdapter](https://github.com/platonline/platon_android_sdk/wiki/PlatonTransactionAdapter) - API-адаптер для облегчения извлечения данных транзакций
 * [PlatonRecurringAdapter](https://github.com/platonline/platon_android_sdk/wiki/PlatonRecurringAdapter) - API для облегчения платежей, обычно используемых для создания новых транзакций на основе уже сохраненной информации о держателях карт из предыдущих операций
 * [PlatonScheduleAdapter](https://github.com/platonline/platon_android_sdk/wiki/PlatonScheduleAdapter) - API-адаптер для облегчения платежей по графику (повторяющихся). Плательщик может сделать следующий вариант оплаты: регулярный с периодом между платежами, ограничить оплату указанной суммы (транзакции), может установить задержку, после которой первые и последующие платежи с заданным периодом
-
-Дополнительные классы которые использует СДК описаны в [PlatonUtils](https://github.com/platonline/platon_android_sdk/wiki/PlatonUtils)
