@@ -18,6 +18,7 @@ public Call schedule(
 <br/>
 Отсроченный платеж для транзакции
 Сделки создаются платежной платформой на основе данных, взятых из первичной транзакции
+
 ```java
 public Call deschedule(
     @NonNull final PlatonRecurring platonRecurring,
