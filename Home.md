@@ -24,7 +24,7 @@ PlatonRecurring платежи, используемые для создания
 
 Показать кнопку google pay:
 Вы можете настроить кнопку google pay с помощью xml:
-```
+```java
 <com.platon.sdk.widget.GooglePayButton     
 android:id="@+id/google_pay_button"     
 android:layout_width="match_parent"     
@@ -41,11 +41,10 @@ app:shadow="true"/>
 `app:shadow` – если `true`, то кнопка будет с контуром (доступно только для белых кнопок)
 
 Для пользования кнопкой google pay добавьте код:
-```
+```java
 public class GooglePayActivity extends BaseActivity implements PlatonGooglePayCallback { 
 	private GooglePayButton googlePayButton;
         private GooglePayHelper googlePayHelper;
-
 @Override 
 protected void onCreate(@Nullable Bundle savedInstanceState) {
  	super.onCreate(savedInstanceState);
@@ -73,7 +72,7 @@ protected void onCreate(@Nullable Bundle savedInstanceState) {
 `enviroment` – значение `GooglePayHelper.ENVIRONMENT_TEST` для тесту, `GooglePayHelper.ENVIRONMENT_PRODUCTION` для проду
 
 Чтобы получить данные с GooglePayApp:
-```
+```java
 @Override 
 protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) { 
     super.onActivityResult(requestCode, resultCode, data); 
@@ -93,7 +92,7 @@ PlatonGooglePayAdapter
  `error` - ошибка процесса оплаты
  `failure` - ошибка запроса
 Система единого сообщения(SMS). SMS представляет собой транзакцию SALE. Он используется для авторизации и записи одновременно. Эта операция обычно используется для немедленных платежей.
-```
+```java
 public Call sale(
          @NonNull final PlatonOrderGooglePay order,
          @NonNull final String paymentToken,
@@ -103,7 +102,7 @@ public Call sale(
 )
 ```
 Эта операция использовалась для хранения средств на платежной карточке. Другими словами, это первый шаг двух этапной транзакции. Средства вычитаются и удерживаются с кредитной карты клиента. Обратите внимание, что деньги еще не переведены на торговый счет. Это происходит при захвате кредитной карты
-```
+```java
 public Call auth(
         @NonNull final PlatonOrderGooglePay order,
         @NonNull final String paymentToken,
