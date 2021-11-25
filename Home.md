@@ -24,7 +24,7 @@ PlatonRecurring платежи, используемые для создания
 
 Показать кнопку google pay:
 Вы можете настроить кнопку google pay с помощью xml:
-```java
+```xml
 <com.platon.sdk.widget.GooglePayButton     
 android:id="@+id/google_pay_button"     
 android:layout_width="match_parent"     
