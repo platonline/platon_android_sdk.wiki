@@ -69,7 +69,7 @@ protected void onCreate(@Nullable Bundle savedInstanceState) {
 	    } 
 	});
 ```
-`enviroment` – значение `GooglePayHelper.ENVIRONMENT_TEST` для тесту, `GooglePayHelper.ENVIRONMENT_PRODUCTION` для проду
+`enviroment` – значение `GooglePayHelper.ENVIRONMENT_TEST` для теста, `GooglePayHelper.ENVIRONMENT_PRODUCTION` для прода.
 
 Чтобы получить данные с GooglePayApp:
 ```java
@@ -101,7 +101,7 @@ public Call sale(
         @NonNull final PlatonGooglePayCallback platonGooglePayCallback 
 )
 ```
-Эта операция использовалась для хранения средств на платежной карточке. Другими словами, это первый шаг двух этапной транзакции. Средства вычитаются и удерживаются с кредитной карты клиента. Обратите внимание, что деньги еще не переведены на торговый счет. Это происходит при захвате кредитной карты
+Эта операция использовалась для хранения средств на платежной карточке. Другими словами, это первый шаг двух этапной транзакции. Средства списываются и удерживаются с кредитной карты клиента.  Обратите внимание, что деньги еще не переведены на расчетный счет. Это происходит при захвате кредитной карты.
 ```java
 public Call auth(
         @NonNull final PlatonOrderGooglePay order,
